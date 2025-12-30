@@ -38,7 +38,7 @@ namespace Regras.RegrasPessoas
 
         #endregion
 
-        #region Métodos de Negócio
+        #region Métodos 
 
         /// <summary>
         /// Adiciona um senhorio após validação das regras de negócio.
@@ -90,9 +90,7 @@ namespace Regras.RegrasPessoas
             return dadosSenhorios.Listar();
         }
 
-        #endregion
 
-        #region Persistência
 
         /// <summary>
         /// Guarda os senhorios em ficheiro binário.

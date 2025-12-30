@@ -38,7 +38,7 @@ namespace Regras.RegrasImoveis
 
         #endregion
 
-        #region Métodos de Negócio
+        #region Métodos 
 
         /// <summary>
         /// Adiciona um imóvel após validação das regras de negócio.
@@ -90,9 +90,7 @@ namespace Regras.RegrasImoveis
             return dadosImoveis.Listar();
         }
 
-        #endregion
-
-        #region Persistência
+        
 
         /// <summary>
         /// Guarda os imóveis em ficheiro binário.

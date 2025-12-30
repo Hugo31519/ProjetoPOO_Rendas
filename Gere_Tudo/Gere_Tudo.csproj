@@ -43,7 +43,6 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Class1.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
@@ -55,9 +54,13 @@
       <Project>{3f1c9c06-ca8b-46e3-ad07-190806a77eb1}</Project>
       <Name>Bo_1</Name>
     </ProjectReference>
-    <ProjectReference Include="..\Dados\Dados.csproj">
-      <Project>{bcc91300-9a45-4e6f-b96f-5a005b477c03}</Project>
-      <Name>Dados</Name>
+    <ProjectReference Include="..\Exceptions\Exceptions.csproj">
+      <Project>{5abdd27c-80df-43c1-aaac-7dce212ca29c}</Project>
+      <Name>Exceptions</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Regras\Regras.csproj">
+      <Project>{fb3f33f0-611f-4726-9cf5-ad7e6fe266d6}</Project>
+      <Name>Regras</Name>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

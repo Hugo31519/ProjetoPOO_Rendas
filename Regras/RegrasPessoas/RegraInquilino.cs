@@ -39,7 +39,7 @@ namespace Regras.RegrasPessoas
 
             #endregion
 
-            #region Métodos de Negócio
+            #region Métodos 
 
             /// <summary>
             /// Adiciona um inquilino após validação das regras de negócio.
@@ -94,16 +94,16 @@ namespace Regras.RegrasPessoas
                 return dadosInquilinos.Listar();
             }
 
-            #endregion
 
-            #region Persistência
 
-            /// <summary>
-            /// Guarda os inquilinos em ficheiro binário.
-            /// </summary>
-            /// <param name="ficheiro">Nome ou caminho do ficheiro.</param>
-            /// <returns>True se a gravação for bem-sucedida.</returns>
-            public bool GuardarBin(string ficheiro)
+
+
+        /// <summary>
+        /// Guarda os inquilinos em ficheiro binário.
+        /// </summary>
+        /// <param name="ficheiro">Nome ou caminho do ficheiro.</param>
+        /// <returns>True se a gravação for bem-sucedida.</returns>
+        public bool GuardarBin(string ficheiro)
             {
                 return dadosInquilinos.GuardarBin(ficheiro);
             }

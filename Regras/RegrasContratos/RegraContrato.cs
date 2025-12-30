@@ -58,7 +58,7 @@ namespace Regras.RegrasContratos
 
         #endregion
 
-        #region Métodos de Negócio
+        #region Métodos 
 
         /// <summary>
         /// Adiciona um contrato após validação das regras de negócio.
@@ -121,9 +121,7 @@ namespace Regras.RegrasContratos
             return dadosContratos.Listar();
         }
 
-        #endregion
-
-        #region Persistência
+        
 
         /// <summary>
         /// Guarda os contratos em ficheiro binário.

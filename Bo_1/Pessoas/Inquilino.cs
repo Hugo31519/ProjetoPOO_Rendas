@@ -43,12 +43,12 @@ namespace Bo_1.Pessoas
         
         public Inquilino(string nome, string nif, string email, string telefone, string morada, int id)
         {
-            Nome = nome;
-            Nif = nif;
-            Email = email;
-            Telefone = telefone;
-            Morada = morada;
-            Id = id;
+           Nome = nome;
+           Nif = nif;
+           Email = email;
+           Telefone = telefone;
+           Morada = morada;
+           Id = id;
         }
 
         #endregion
